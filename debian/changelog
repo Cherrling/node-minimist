@@ -1,7 +1,16 @@
+node-minimist (1.2.8+~cs5.3.5-1) unstable; urgency=medium
+
+  * Team upload
+  * Update standards version to 4.6.2, no changes needed.
+  * New upstream version 1.2.8+~cs5.3.5
+
+ -- Yadd <yadd@debian.org>  Sun, 21 Jan 2024 17:17:10 +0400
+
 node-minimist (1.2.7+~cs5.3.2-2) unstable; urgency=medium
 
   * Team upload
-  * Authorize __proto__ call during autopkgtest: test verifies prototype pollution
+  * Authorize __proto__ call during autopkgtest: test verifies prototype
+    pollution
 
  -- Yadd <yadd@debian.org>  Mon, 31 Oct 2022 09:30:36 +0100
 
